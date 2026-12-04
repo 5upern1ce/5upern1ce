@@ -82,14 +82,14 @@ In a moment of extreme boredom, I decided to create a spreadsheet to keep track 
 
 | Component | Specification |
 |-----------|---------------|
-| **CPU** | [AMD Ryzen 5 5500](https://www.amd.com/en/products/cpu/amd-ryzen-5-5500) |
-| **GPU** | [NVIDIA GeForce RTX 4060 8GB](https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4060/) |
-| **RAM** | [16GB DDR4](https://www.crucial.com/memory/ddr4) |
+| **CPU** | [AMD Ryzen 7 9800x3D](https://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-7-9800x3d.html) |
+| **GPU** | [AMD Radeon RX 9070 XT](https://www.xfxforce.com/shop/xfx-swift-amd-radeon-rx-9070xt-triple-fan-gaming-edition) |
+| **RAM** | [16GB DDR5](https://www.overclockers.co.uk/v-color-1-1-manta-xsky-rgb-expo-16gb-1x16gb-ddr5-c30-6000mhz-single-channel-kit-black/MEM-VCR-08335.html) |
 | **Storage** | [1TB NVMe SSD](https://www.samsung.com/semiconductor/minisite/ssd/product/consumer/970evo/) |
 | **Storage** | 2TB HDD (Harvested from old PC) |
 | **Storage** | 3TB HDD (Harvested from old PC) |
-| **Motherboard** | [Gigabyte B550M K](https://www.gigabyte.com/Motherboard/B550M-K-rev-10#kf) |
-| **Power Supply** | [650W 80+ Bronze](https://www.novatech.co.uk/products/corsair-cx-series-cx650-650w-80-plus-bronze-atx-power-supply/cp-9020278-uk.html) |
+| **Motherboard** | [B650 AORUS ELITE AX V2](https://www.gigabyte.com/uk/Motherboard/B650-AORUS-ELITE-AX-V2) |
+| **Power Supply** | [be quiet! Pure Power 13 M 1200W](https://www.overclockers.co.uk/be-quiet-pure-power-13-m-1200w-atx-3.1-pcie-5.1-80-plus-gold-modular-power-supply/POW-BEQ-07494.html) |
 
 ### 🖱️ **Peripherals:**
 
