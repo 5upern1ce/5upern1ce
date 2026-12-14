@@ -83,7 +83,7 @@ In a moment of extreme boredom, I decided to create a spreadsheet to keep track 
 | Component | Specification |
 |-----------|---------------|
 | **CPU** | [AMD Ryzen 7 9800x3D](https://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-7-9800x3d.html) |
-| **GPU** | [AMD Radeon RX 9070 XT](https://www.xfxforce.com/shop/xfx-swift-amd-radeon-rx-9070xt-triple-fan-gaming-edition) |
+| **GPU** | [AMD Radeon RX 9070 XT](https://www.sapphiretech.com/en/consumer/pulse-radeon-rx-9070-xt-16g-gddr6) |
 | **RAM** | [16GB DDR5](https://www.overclockers.co.uk/v-color-1-1-manta-xsky-rgb-expo-16gb-1x16gb-ddr5-c30-6000mhz-single-channel-kit-black/MEM-VCR-08335.html) |
 | **Storage** | [1TB NVMe SSD](https://www.samsung.com/semiconductor/minisite/ssd/product/consumer/970evo/) |
 | **Storage** | 2TB HDD (Harvested from old PC) |
